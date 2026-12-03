@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>COUNTER AUDIT — Dossier fiscal d’entreprise (Revenu Québec / ARC)</title>
-<meta name="description" content="Triage et orientation bilingues pour entreprises confrontées à une cotisation de 50 000 $+, des déclarations en retard ou une saisie. Aucun NAS ni document à l’accueil.">
+<title>COUNTER AUDIT — Un dossier fiscal compliqué? On vous aide à trouver la suite.</title>
+<meta name="description" content="Triage bilingue pour propriétaires d’entreprise aux prises avec l’ARC ou Revenu Québec. Décrivez votre avis, l’estimation de l’agence et les mesures en cours — sans envoyer de documents.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#070E18">
-<link rel="canonical" href="https://mrmagnifique666.github.io/counter-audit-preview/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f1e9">
+<link rel="canonical" href="https://mrmagnifique666.github.io/counter-audit-visual-preview/">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/styles.css?v=2">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="COUNTER AUDIT">
-<meta property="og:title" content="COUNTER AUDIT — Dossier fiscal d’entreprise">
-<meta property="og:description" content="Triage bilingue pour les entreprises confrontées à une cotisation importante, des déclarations en retard ou une saisie.">
+<meta property="og:title" content="COUNTER AUDIT — A tax notice? Find your next step.">
+<meta property="og:description" content="A calm first step for business owners dealing with the CRA or Revenu Québec.">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:locale:alternate" content="en_CA">
 <meta name="twitter:card" content="summary">
@@ -57,6 +57,7 @@
       <a href="#faq" data-i18n="nav.faq">Questions fréquentes</a>
     </nav>
     <div class="header-actions">
+      <a class="btn btn-primary header-cta" href="#wizard" data-i18n="hero.cta">Commencer le triage</a>
       <button type="button" class="lang-toggle" id="lang-toggle" data-i18n="nav.lang" aria-live="polite">English</button>
     </div>
   </div>
@@ -84,16 +85,11 @@
           <span class="fact" data-i18n="hero.no_ids"></span>
         </p>
       </div>
-      <aside class="hero-mark casefile" aria-label="Aperçu du triage de dossier">
-        <div class="casefile-top"><span data-i18n="hero.case_kicker">COUNTER AUDIT · FILE REVIEW</span><span class="casefile-stamp">01 / 04</span></div>
-        <div class="casefile-amount" data-i18n="hero.case_amount">50 000 $+</div>
-        <div class="casefile-caption" data-i18n="hero.case_caption">Montant allégué · triage prioritaire</div>
-        <div class="casefile-tags"><span data-i18n="hero.case_tag1">Revenu Québec</span><span data-i18n="hero.case_tag2">Revenue Canada</span></div>
-        <div class="casefile-rule"></div>
-        <p class="casefile-headline" data-i18n="hero.case_title">Cotisation. Déclarations en retard. Compte saisi.</p>
-        <p class="casefile-copy" data-i18n="hero.case_copy">On clarifie l’étape du dossier et on vous oriente vers le spécialiste adapté.</p>
-        <div class="casefile-bottom"><span class="casefile-mark">CA</span><span data-i18n="hero.case_footer">Un premier tri. Un prochain interlocuteur clair.</span></div>
-      </aside>
+      <figure class="hero-visual">
+        <img src="assets/img/owner-specialist.webp" alt="Une propriétaire d’entreprise examine calmement un dossier avec un spécialiste fiscal." width="1672" height="941" fetchpriority="high" decoding="async">
+        <figcaption class="visual-note"><span class="visual-note-icon" aria-hidden="true">✳</span><span><strong data-i18n="hero.visual_title">Un regard clair. Une prochaine étape.</strong><small data-i18n="hero.visual_caption">Commencez par expliquer ce que l’agence vous réclame.</small></span></figcaption>
+        <span class="visual-index" aria-hidden="true">01 — 04</span>
+      </figure>
     </div>
   </section>
 
@@ -188,6 +184,10 @@
         <h2 id="how-title" data-i18n="how.title">Comment fonctionne la qualification</h2>
         <p data-i18n="how.lead"></p>
       </div>
+      <figure class="section-photo">
+        <img src="assets/img/tax-file-review.webp" alt="Un dossier d’entreprise est organisé pour en clarifier les prochaines étapes." width="1536" height="1024" loading="lazy" decoding="async">
+        <figcaption data-i18n="how.photo_caption">On commence par remettre les faits en ordre.</figcaption>
+      </figure>
       <div class="grid grid-2">
         <article class="card"><span class="step-num" aria-hidden="true">1</span><h3 data-i18n="how.steps.one.title"></h3><p data-i18n="how.steps.one.desc"></p></article>
         <article class="card"><span class="step-num" aria-hidden="true">2</span><h3 data-i18n="how.steps.two.title"></h3><p data-i18n="how.steps.two.desc"></p></article>
@@ -308,18 +308,20 @@
 
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <p class="footer-disclaimer" data-i18n="footer.disclaimer"></p>
-      <p class="footer-disclaimer" data-i18n="footer.legal"></p>
-    </div>
-    <div>
-      <p class="footer-disclaimer" data-i18n="footer.not_firm"></p>
-      <div class="footer-links">
-        <button type="button" class="lang-toggle" id="privacy-open" data-i18n="privacy.title">Confidentialité</button>
-        <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      <div>
+        <a class="brand footer-brand" href="#top" aria-label="COUNTER AUDIT">
+          <img src="assets/img/logo.svg" alt="" width="38" height="38" loading="lazy" decoding="async">
+          <span class="brand-name">COUNTER <span>AUDIT</span></span>
+        </a>
+        <p class="footer-disclaimer" data-i18n="footer.disclaimer"></p>
       </div>
-      <p class="footer-disclaimer" data-i18n="footer.rights"></p>
-    </div>
+      <div>
+        <div class="footer-links">
+          <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+          <button type="button" class="lang-toggle" id="privacy-open" data-i18n="privacy.title">Confidentialité</button>
+        </div>
+        <p class="footer-disclaimer" data-i18n="footer.rights"></p>
+      </div>
   </div>
 </footer>
 
@@ -350,6 +352,6 @@
 </div>
 
 <script src="assets/js/config.js"></script>
-<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/app.js?v=2"></script>
 </body>
 </html>

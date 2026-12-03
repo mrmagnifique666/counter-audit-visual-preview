@@ -19,6 +19,7 @@ let privacyStartedAt = Date.now();
 /* ------------------------------------------------------------------ state */
 
 let answers = {};
+let amountDraft = '';
 let honeypot = '';
 let stepIndex = 0;
 let startedAt = Date.now();
@@ -40,7 +41,7 @@ const STEP_FIELDS = {
     { name: 'notice_type', type: 'radio', group: 'notice_type' },
     { name: 'amount_basis', type: 'radio', group: 'amount_basis' },
   ],
-  amount: [{ name: 'amount_bracket', type: 'radio', group: 'amount_bracket' }],
+  amount: [{ name: 'amount_bracket', type: 'currency' }],
   enforcement: [{ name: 'enforcement', type: 'checkbox', group: 'enforcement' }],
   deadline: [{ name: 'deadline', type: 'radio', group: 'deadline' }],
   court: [{ name: 'court_filed', type: 'radio', group: 'court_filed' }],
@@ -59,6 +60,17 @@ const STEP_FIELDS = {
 const el = (sel, root = document) => root.querySelector(sel);
 const els = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 const tr = (key, vars) => t(locale, key, vars);
+
+function amountToBracket(value) {
+  if (String(value).trim() === '') return '';
+  const amount = Number(value);
+  if (!Number.isFinite(amount) || amount < 0) return '';
+  if (amount < 25000) return 'lt25k';
+  if (amount < 50000) return '25to49';
+  if (amount < 100000) return '50to99';
+  if (amount < 250000) return '100to249';
+  return '250plus';
+}
 
 /** Resolve a raw (possibly nested) dictionary node, for option groups. */
 function node(key) {
@@ -163,7 +175,15 @@ function renderStep() {
   parts.push(`<p class="field-help">${safeText(tr(`wizard.steps.${step.id}.help`))}</p>`);
 
   for (const def of defs) {
-    if (def.type === 'radio' || def.type === 'checkbox') {
+    if (def.type === 'currency') {
+      parts.push('<div class="field amount-entry">');
+      parts.push(`<label for="${def.name}">${safeText(tr('wizard.fields.amount.label'))}</label>`);
+      parts.push('<div class="amount-field"><span class="currency-prefix" aria-hidden="true">$</span>' +
+        `<input type="number" id="${def.name}" name="${def.name}" min="0" step="1" inputmode="decimal" placeholder="${safeText(tr('wizard.fields.amount.placeholder'))}" value="${safeText(amountDraft)}" aria-describedby="amount-hint err-${def.name}"></div>`);
+      parts.push(`<p class="amount-hint" id="amount-hint">${safeText(tr('wizard.amount_hint'))}</p>`);
+      parts.push(errorNode(def.name, 'errors.required'));
+      parts.push('</div>');
+    } else if (def.type === 'radio' || def.type === 'checkbox') {
       const options = Object.entries(node(`wizard.options.${def.group}`));
       parts.push('<div class="options two-col">');
       for (const [value, label] of options) {
@@ -258,6 +278,9 @@ function wireStepInputs() {
         }
       } else if (input.type === 'radio') {
         answers[name] = input.value;
+      } else if (name === 'amount_bracket') {
+        amountDraft = input.value;
+        answers.amount_bracket = amountToBracket(amountDraft);
       } else {
         answers[name] = input.value;
       }
@@ -492,6 +515,7 @@ function renderResult(data) {
 
 function resetAll() {
   answers = {};
+  amountDraft = '';
   honeypot = '';
   stepIndex = 0;
   startedAt = Date.now();

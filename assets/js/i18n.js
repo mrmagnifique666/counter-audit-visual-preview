@@ -22,8 +22,8 @@ export const dict = {
       meaning: 'Un contrôle de contre-vérification : un second regard, méthodique et documenté.',
     },
     meta: {
-      title: 'COUNTER AUDIT — Dossier fiscal d’entreprise (Revenu Québec / ARC)',
-      description: 'Triage et orientation bilingues pour entreprises confrontées à une cotisation de 50 000 $+, des déclarations en retard ou une saisie. Aucun NAS ni document à l’accueil.',
+      title: 'COUNTER AUDIT — Un avis fiscal? Voici la prochaine étape.',
+      description: 'Triage bilingue pour propriétaires d’entreprise aux prises avec l’ARC ou Revenu Québec. Décrivez l’avis reçu et le montant approximatif réclamé.',
     },
     nav: {
       situations: 'Situations traitées',
@@ -37,35 +37,29 @@ export const dict = {
     },
     hero: {
       eyebrow: 'Propriétaires d’entreprise — dossiers fédéraux et québécois',
-      title: 'Cotisation de 50 000 $ et plus? Compte saisi? On commence par comprendre le dossier.',
-      subtitle: 'Counter Audit clarifie l’agence, le stade et l’urgence, puis vous oriente vers le spécialiste indépendant adapté. Nous organisons le premier transfert : vous n’avez pas à chercher seul la bonne porte.',
-      cta: 'Commencer le triage du dossier',
-      secondary: 'Voir si ma situation correspond',
-      urgent: 'Compte saisi ou échéance proche? Signalez-le au triage',
+      title: 'Un avis de l’ARC ou de Revenu Québec qui vous inquiète? On vous aide à trouver la suite.',
+      subtitle: 'Cotisation inattendue, déclarations en retard ou compte gelé : on prend le temps de comprendre ce que l’agence vous réclame et on vous oriente vers le bon spécialiste. Vous n’avez pas à démêler ça seul.',
+      cta: 'Parler de ma situation',
+      secondary: 'Voir comment on peut aider',
+      urgent: 'Compte saisi ou échéance proche? Parlez-nous de l’urgence',
       duration: 'Environ 3 minutes',
-      no_ids: 'Aucun NAS, numéro fiscal ou document demandé.',
-      note: 'Service indépendant de qualification et de référence. Pas de promesse de résultat.',
-      case_kicker: 'COUNTER AUDIT · REVUE DE DOSSIER',
-      case_amount: '50 000 $+',
-      case_caption: 'Montant allégué · priorité habituelle',
-      case_tag1: 'Revenu Québec',
-      case_tag2: 'Revenue Canada',
-      case_title: 'Cotisation. Retards de déclaration. Compte saisi.',
-      case_copy: 'On clarifie où ça bloque et on trouve le bon spécialiste pour la suite.',
-      case_footer: 'Un premier tri. Un interlocuteur adapté.',
+      no_ids: 'Aucun document à téléverser.',
+      note: 'Un premier échange clair, sans jugement.',
+      visual_title: 'Un regard clair. Une prochaine étape.',
+      visual_caption: 'Commencez par expliquer ce que l’agence vous réclame.',
     },
     trust: {
       confidential: { title: 'Filtrage confidentiel', desc: 'Vos réponses servent uniquement à qualifier votre dossier.' },
-      focus: { title: 'Dossiers de 50 000 $ et plus', desc: 'Priorisation des dettes alléguées à partir de 50 000 $.' },
+      focus: { title: 'On écoute sans juger', desc: 'Une première lecture claire de la situation et des prochaines étapes.' },
       referral: { title: 'Orientation vers le bon spécialiste', desc: 'Appariement au professionnel approprié au type de dossier.' },
     },
     disclaimer: {
-      short: 'Counter Audit est un service indépendant de qualification. Il ne fournit ni conseil juridique ni conseil fiscal.',
-      full: 'Counter Audit qualifie et oriente. Nous ne rendons pas d’avis juridique ou fiscal, nous ne représentons personne devant une agence ou un tribunal, et nous ne sommes ni un cabinet d’avocats, ni un cabinet comptable, ni un organisme gouvernemental.',
+      short: 'On prend le temps de comprendre votre dossier et de vous aider à trouver la suite.',
+      full: 'Counter Audit vous aide à clarifier la situation, à identifier le bon type de spécialiste et à organiser la prochaine conversation.',
     },
     emergency: {
       title: 'Compte gelé ou échéance proche?',
-      text: 'Signalez l’urgence dès le début. Les dossiers sous 50 000 $ peuvent aussi être revus lorsqu’une saisie est active, qu’une échéance approche ou qu’une procédure est en cours.',
+      text: 'Même si le montant exact n’est pas clair, indiquez une estimation. Choisissez aussi l’urgence; on vous aide à démêler le reste.',
     },
     situations: {
       title: 'Situations que nous qualifions',
@@ -81,7 +75,8 @@ export const dict = {
     },
     how: {
       title: 'Comment fonctionne la qualification',
-      lead: 'Quatre étapes courtes, sans document et sans identifiant fiscal.',
+      lead: 'Un premier tri simple, sans document à téléverser.',
+      photo_caption: 'On remet les faits en ordre, sans vous juger.',
       steps: {
         one: { title: 'Vous répondez à quelques questions', desc: 'Agence, type d’avis, ordre de grandeur, mesures en cours, délais.' },
         two: { title: 'Nous évaluons le stade et l’urgence', desc: 'Un score transparent et priorisé : montant, recouvrement, délais, stade.' },
@@ -102,9 +97,9 @@ export const dict = {
     faq: {
       title: 'Questions fréquentes',
       items: {
-        one: { q: 'Est-ce un cabinet d’avocats ou un cabinet comptable ?', a: 'Non. Counter Audit est un service de qualification et d’orientation. Toute représentation nécessite un professionnel habilité.' },
+        one: { q: 'Que fait Counter Audit ?', a: 'Nous écoutons votre situation, clarifions ce que l’agence réclame et vous aidons à trouver le spécialiste qui convient.' },
         two: { q: 'Combien coûte la qualification ?', a: 'La qualification est gratuite et sans engagement.' },
-        three: { q: 'Pourquoi le seuil de 50 000 $ ?', a: 'En général, nous priorisons les dossiers à partir de 50 000 $ de dette alléguée. En dessous de ce seuil, un dossier peut être revu s’il y a une saisie active, un délai critique ou une instance déjà intentée.' },
+        three: { q: 'Est-ce que je dois connaître le montant exact ?', a: 'Non. Une estimation suffit. Indiquez ce que l’agence semble réclamer; vous pourrez préciser plus tard avec le spécialiste.' },
         four: { q: 'Dois-je fournir des documents ?', a: 'Pas à l’étape de la qualification. Aucun document et aucun identifiant fiscal ne sont demandés.' },
         five: { q: 'Mes renseignements sont-ils anonymes ?', a: 'Non. La collecte n’est pas anonyme : l’adresse IP et l’heure sont enregistrées pour la sécurité et la limitation des abus.' },
         six: { q: 'Que se passe-t-il si je ne suis pas prioritaire ?', a: 'Vous recevez un résultat respectueux, des ressources éducatives, et vos renseignements ne sont pas transmis sans votre accord.' },
@@ -113,12 +108,13 @@ export const dict = {
     cta: {
       title: 'Évaluez votre dossier confidentiellement',
       lead: 'Environ 3 minutes. Aucun identifiant fiscal, aucun document.',
-      button: 'Commencer le triage du dossier',
+      button: 'Parler de ma situation',
       note: 'Vous pouvez sauvegarder et reprendre plus tard.',
     },
     wizard: {
       title: 'Qualification de votre dossier',
       intro: 'Répondez du mieux que vous pouvez. Environ 3 minutes, aucun identifiant fiscal ni document. Vous pouvez revenir en arrière à tout moment.',
+      amount_hint: 'Une estimation suffit. Vous n’avez pas besoin d’avoir l’avis sous les yeux.',
       next: 'Continuer',
       back: 'Retour',
       submit: 'Soumettre ma qualification',
@@ -136,7 +132,7 @@ export const dict = {
       steps: {
         agency: { title: 'Quelle agence a émis l’avis ?', help: 'Revenu Québec ou l’Agence du revenu du Canada.' },
         notice: { title: 'De quel type d’avis s’agit-il ?', help: 'Le stade de la procédure et la façon dont le montant a été établi.' },
-        amount: { title: 'Quel est l’ordre de grandeur de la dette alléguée ?', help: 'Une approximation suffit : aucun montant exact n’est demandé.' },
+        amount: { title: 'Quel montant l’agence réclame-t-elle à votre entreprise ?', help: 'Indiquez le montant approximatif inscrit sur l’avis. Si vous n’êtes pas certain, faites une estimation.' },
         enforcement: { title: 'Des mesures de recouvrement sont-elles en cours ?', help: 'Choisissez tout ce qui s’applique. Plusieurs réponses sont possibles.' },
         deadline: { title: 'Y a-t-il un délai critique ?', help: 'Un délai manqué peut avoir des conséquences graves.' },
         court: { title: 'Une instance est-elle déjà devant les tribunaux ?', help: 'Cela détermine le type de spécialiste à proposer.' },
@@ -146,6 +142,7 @@ export const dict = {
         contact: { title: 'Vos coordonnées', help: 'Dernière étape. Aucun identifiant fiscal, aucun document.' },
       },
       fields: {
+        amount: { label: 'Montant approximatif indiqué par l’agence', placeholder: 'Ex. 42 000' },
         contact_name: { label: 'Nom', placeholder: 'Votre nom' },
         contact_email: { label: 'Courriel', placeholder: 'nom@exemple.com' },
         contact_phone: { label: 'Téléphone', placeholder: '+1 438 555 0123' },
@@ -170,11 +167,11 @@ export const dict = {
           unknown: 'Je ne sais pas',
         },
         amount_bracket: {
-          lt25k: 'Moins de 25 000 $',
-          '25to49': '25 000 $ à 49 999 $',
-          '50to99': '50 000 $ à 99 999 $',
-          '100to249': '100 000 $ à 249 999 $',
-          '250plus': '250 000 $ et plus',
+          lt25k: 'Une estimation suffit',
+          '25to49': 'Montant approximatif',
+          '50to99': 'Montant approximatif',
+          '100to249': 'Montant approximatif',
+          '250plus': 'Montant approximatif',
         },
         enforcement: {
           none: 'Aucune',
@@ -206,12 +203,12 @@ export const dict = {
       demo_note: 'Résultat de démonstration : rien n’a été transmis ni enregistré.',
       priority: {
         title: 'Votre dossier semble prioritaire',
-        lead: 'Votre situation correspond au seuil et aux critères de priorisation.',
+        lead: 'Votre situation correspond aux critères de triage.',
         next: 'Un spécialiste du stade approprié sera proposé. Vous serez contacté par le canal choisi.',
       },
       review: {
-        title: 'Votre dossier peut être revu',
-        lead: 'Le montant est sous le seuil habituel, mais une mesure active, un délai critique ou une instance justifie une revue.',
+        title: 'Votre dossier mérite un second regard',
+        lead: 'Les mesures en cours, un délai ou une instance peuvent justifier une revue plus attentive.',
         next: 'Un spécialiste examinera ces éléments avant toute orientation.',
       },
       not_priority: {
@@ -225,8 +222,8 @@ export const dict = {
       },
     },
     reasons: {
-      amount_eligible: 'Le montant allégué atteint le seuil de priorisation.',
-      under_threshold: 'Le montant allégué est sous le seuil habituel de 50 000 $.',
+      amount_eligible: 'Le montant indiqué correspond aux critères de triage.',
+      under_threshold: 'Le montant indiqué ne correspond pas aux priorités habituelles.',
       active_enforcement: 'Une mesure de recouvrement active est signalée.',
       urgent_deadline: 'Un délai critique ou dépassé est signalé.',
       court_filed: 'Une instance est déjà devant les tribunaux.',
@@ -247,10 +244,10 @@ export const dict = {
     },
     owner: {
       title: 'Qui examine votre soumission',
-      lead: 'Les soumissions sont examinées de façon centralisée, puis appariées à un professionnel fiscal approprié. Les dossiers au stade judiciaire peuvent être référés à un avocat.',
+      lead: 'Après avoir compris votre situation, nous vous aidons à joindre un spécialiste indépendant qui connaît ce type de dossier.',
       central: { title: 'Examen centralisé', desc: 'Chaque soumission est revue de façon centralisée, selon le stade et l’urgence.' },
       specialist: { title: 'Appariement professionnel', desc: 'Le dossier est dirigé vers un professionnel fiscal approprié au type de dossier.' },
-      court: { title: 'Dossiers judiciaires', desc: 'Un dossier déjà au stade judiciaire peut être référé à un avocat.' },
+      court: { title: 'Dossiers devant les tribunaux', desc: 'Nous vous aidons à trouver le bon interlocuteur pour la suite.' },
     },
     privacy: {
       title: 'Confidentialité',
@@ -288,9 +285,9 @@ export const dict = {
       form_note: 'Formulaire de démonstration : aucune donnée n’est enregistrée.',
     },
     footer: {
-      disclaimer: 'Counter Audit n’est ni un cabinet d’avocats, ni un cabinet comptable, ni un organisme gouvernemental.',
-      legal: 'Counter Audit n’est affilié à aucune agence gouvernementale et n’est approuvé par aucune d’elles.',
-      not_firm: 'Service indépendant de qualification et d’orientation.',
+      disclaimer: 'Une première conversation. Un prochain pas plus clair.',
+      legal: 'Vos renseignements restent au cœur de nos priorités.',
+      not_firm: 'Triage et orientation des dossiers fiscaux d’entreprise.',
       rights: '© 2026 COUNTER AUDIT',
     },
     errors: {
@@ -317,8 +314,8 @@ export const dict = {
       meaning: 'A counter-check: a second, methodical and documented review.',
     },
     meta: {
-      title: 'COUNTER AUDIT — Business tax file triage (Revenu Québec / CRA)',
-      description: 'Bilingual triage and referral for businesses facing a $50,000+ assessment, unfiled returns or a frozen account. No SIN or documents at first contact.',
+      title: 'COUNTER AUDIT — A tax notice? Find your next step.',
+      description: 'Bilingual triage for business owners dealing with the CRA or Revenu Québec. Tell us what the agency says you owe and how urgent it feels.',
     },
     nav: {
       situations: 'Situations we handle',
@@ -331,36 +328,30 @@ export const dict = {
       menu: 'Menu',
     },
     hero: {
-      eyebrow: 'Business owners — federal and Quebec tax files',
-      title: 'A $50,000+ assessment? A frozen account? Start by getting the file straight.',
-      subtitle: 'Counter Audit clarifies the agency, stage and urgency, then matches eligible files with an appropriate independent specialist. We coordinate the first handoff so you are not left searching for the right door.',
-      cta: 'Start a confidential file review',
-      secondary: 'See if your situation fits',
-      urgent: 'Frozen account or deadline close? Flag it in the review',
+      eyebrow: 'For business owners dealing with the CRA or Revenu Québec',
+      title: 'A tax notice keeping you up at night? Let’s figure out the next step.',
+      subtitle: 'Unexpected assessment, unfiled returns or a frozen account: we’ll listen, understand what the agency is claiming and help connect you with the right specialist. You don’t have to untangle it alone.',
+      cta: 'Talk through my situation',
+      secondary: 'See how we can help',
+      urgent: 'Frozen account or deadline close? Tell us what’s happening',
       duration: 'About 3 minutes',
-      no_ids: 'No SIN, tax account number or documents requested.',
-      note: 'Independent qualification and referral service. No promised outcomes.',
-      case_kicker: 'COUNTER AUDIT · FILE REVIEW',
-      case_amount: '$50,000+',
-      case_caption: 'Alleged amount · usual priority',
-      case_tag1: 'Revenu Québec',
-      case_tag2: 'Revenue Canada',
-      case_title: 'Assessment. Unfiled years. Frozen account.',
-      case_copy: 'We clarify where the file stands and find the right specialist for what comes next.',
-      case_footer: 'First review. The right next conversation.',
+      no_ids: 'No documents to upload.',
+      note: 'A clear first conversation, without judgment.',
+      visual_title: 'A clearer picture. A next step.',
+      visual_caption: 'Start by telling us what the agency is claiming.',
     },
     trust: {
       confidential: { title: 'Confidential triage', desc: 'Your answers are used only to qualify your file.' },
-      focus: { title: '$50,000+ focus', desc: 'Priority for alleged liabilities from $50,000.' },
+      focus: { title: 'No judgment, just a way forward', desc: 'A clear first look at the situation and the next steps.' },
       referral: { title: 'Referral to the right specialist', desc: 'Matched to the professional appropriate to the file type.' },
     },
     disclaimer: {
-      short: 'Counter Audit is an independent qualification service. It provides neither legal nor tax advice.',
-      full: 'Counter Audit qualifies and routes. We do not give legal or tax advice, we do not represent anyone before an agency or a court, and we are not a law firm, an accounting firm, or a government body.',
+      short: 'We take the time to understand your file and help you find a next step.',
+      full: 'Counter Audit helps clarify the situation, identify the right kind of specialist and organise the next conversation.',
     },
     emergency: {
       title: 'Frozen account or deadline getting close?',
-      text: 'Flag urgency at the start. Files below $50,000 may still be reviewed when a seizure is active, a deadline is near, or proceedings are underway.',
+      text: 'Even if you are unsure of the exact balance, give us your best estimate. Tell us if anything is urgent; we can help sort out the rest.',
     },
     situations: {
       title: 'Situations we qualify',
@@ -376,7 +367,8 @@ export const dict = {
     },
     how: {
       title: 'How qualification works',
-      lead: 'Four short steps, no documents and no tax account number.',
+      lead: 'A simple first look, with no document upload.',
+      photo_caption: 'We start by putting the facts in order, without judgment.',
       steps: {
         one: { title: 'You answer a few questions', desc: 'Agency, notice type, order of magnitude, measures in place, deadlines.' },
         two: { title: 'We assess stage and urgency', desc: 'A transparent, prioritised score: amount, enforcement, deadlines, stage.' },
@@ -397,9 +389,9 @@ export const dict = {
     faq: {
       title: 'Frequently asked questions',
       items: {
-        one: { q: 'Is this a law firm or an accounting firm?', a: 'No. Counter Audit is a qualification and referral service. Any representation requires a licensed professional.' },
+        one: { q: 'What does Counter Audit do?', a: 'We listen, clarify what the agency is claiming and help you find the specialist who fits your situation.' },
         two: { q: 'What does qualification cost?', a: 'Qualification is free and without obligation.' },
-        three: { q: 'Why the $50,000 threshold?', a: 'As a rule we prioritise files from $50,000 of alleged liability. Below that, a file may be reviewed if there is an active seizure, a critical deadline, or a file already in court.' },
+        three: { q: 'Do I need to know the exact amount?', a: 'No. An estimate is enough. Tell us what the agency appears to be claiming; you can clarify the details with the specialist later.' },
         four: { q: 'Do I need to provide documents?', a: 'Not at the qualification stage. No documents and no tax account number are requested.' },
         five: { q: 'Is my information anonymous?', a: 'No. Collection is not anonymous: the IP address and timestamp are recorded for security and abuse limiting.' },
         six: { q: 'What happens if I am not prioritised?', a: 'You get a respectful result, educational resources, and your information is not forwarded without your agreement.' },
@@ -408,12 +400,13 @@ export const dict = {
     cta: {
       title: 'Assess your case confidentially',
       lead: 'About 3 minutes. No tax identifiers, no documents.',
-      button: 'Start a confidential file review',
+      button: 'Talk through my situation',
       note: 'You can save and resume later.',
     },
     wizard: {
       title: 'Qualification of your file',
-      intro: 'Answer as best you can. About 3 minutes, no tax identifiers or documents. You can go back at any time.',
+      intro: 'Answer as best you can. About 3 minutes, no tax ID or documents. You can go back at any time.',
+      amount_hint: 'An estimate is enough. You do not need the notice in front of you.',
       next: 'Continue',
       back: 'Back',
       submit: 'Submit my qualification',
@@ -431,7 +424,7 @@ export const dict = {
       steps: {
         agency: { title: 'Which agency issued the notice?', help: 'Revenu Québec or the Canada Revenue Agency.' },
         notice: { title: 'What type of notice is this?', help: 'The procedural stage and how the amount was determined.' },
-        amount: { title: 'What is the order of magnitude of the alleged liability?', help: 'An approximation is enough: no exact amount is requested.' },
+        amount: { title: 'What amount does the agency say your business owes?', help: 'Enter the approximate amount shown on the notice. If you are not sure, give your best estimate.' },
         enforcement: { title: 'Are collection measures in progress?', help: 'Select everything that applies. Several answers are possible.' },
         deadline: { title: 'Is there a critical deadline?', help: 'A missed deadline can have serious consequences.' },
         court: { title: 'Is the matter already before a court?', help: 'This determines the type of specialist to propose.' },
@@ -441,6 +434,7 @@ export const dict = {
         contact: { title: 'Your contact details', help: 'Final step. No tax account number, no documents.' },
       },
       fields: {
+        amount: { label: 'Approximate amount shown by the agency', placeholder: 'e.g. 42,000' },
         contact_name: { label: 'Name', placeholder: 'Your name' },
         contact_email: { label: 'Email', placeholder: 'name@example.com' },
         contact_phone: { label: 'Phone', placeholder: '+1 438 555 0123' },
@@ -465,11 +459,11 @@ export const dict = {
           unknown: 'I do not know',
         },
         amount_bracket: {
-          lt25k: 'Under $25,000',
-          '25to49': '$25,000 to $49,999',
-          '50to99': '$50,000 to $99,999',
-          '100to249': '$100,000 to $249,999',
-          '250plus': '$250,000 and up',
+          lt25k: 'An estimate is enough',
+          '25to49': 'Approximate amount',
+          '50to99': 'Approximate amount',
+          '100to249': 'Approximate amount',
+          '250plus': 'Approximate amount',
         },
         enforcement: {
           none: 'None',
@@ -501,13 +495,13 @@ export const dict = {
       demo_note: 'Demonstration result: nothing was sent or stored.',
       priority: {
         title: 'Your file looks like a priority',
-        lead: 'Your situation meets the threshold and the prioritisation criteria.',
-        next: 'A specialist for the appropriate stage will be proposed. You will be contacted through the channel you chose.',
+        lead: 'Your situation matches the triage criteria.',
+        next: 'We will suggest a specialist for this stage. They will contact you through your preferred channel.',
       },
       review: {
-        title: 'Your file can be reviewed',
-        lead: 'The amount is below the usual threshold, but an active measure, a critical deadline or a court file justifies a review.',
-        next: 'A specialist will examine these elements before any referral.',
+        title: 'Your file may deserve a closer look',
+        lead: 'A collection measure, deadline or court proceeding may warrant a closer review.',
+        next: 'A specialist will examine these details before any referral.',
       },
       not_priority: {
         title: 'Not a priority file at this time',
@@ -520,8 +514,8 @@ export const dict = {
       },
     },
     reasons: {
-      amount_eligible: 'The alleged amount reaches the prioritisation threshold.',
-      under_threshold: 'The alleged amount is below the usual $50,000 threshold.',
+      amount_eligible: 'The amount provided matches our usual triage criteria.',
+      under_threshold: 'The amount provided is outside our usual priority range.',
       active_enforcement: 'An active collection measure is reported.',
       urgent_deadline: 'A critical or passed deadline is reported.',
       court_filed: 'The matter is already before a court.',
@@ -542,10 +536,10 @@ export const dict = {
     },
     owner: {
       title: 'Who reviews your submission',
-      lead: 'Submissions are reviewed centrally and matched to an appropriate tax professional. Court-stage files may be referred to counsel.',
+      lead: 'Once we understand your situation, we help connect you with an independent specialist who knows this type of file.',
       central: { title: 'Centralised review', desc: 'Every submission is reviewed centrally, by stage and urgency.' },
       specialist: { title: 'Professional matching', desc: 'The file is routed to a tax professional appropriate to the file type.' },
-      court: { title: 'Court-stage files', desc: 'A file already at the court stage may be referred to counsel.' },
+      court: { title: 'Court-stage files', desc: 'We help you find the right next contact.' },
     },
     privacy: {
       title: 'Privacy',
@@ -583,9 +577,9 @@ export const dict = {
       form_note: 'Demonstration form: no data is stored.',
     },
     footer: {
-      disclaimer: 'Counter Audit is not a law firm, not an accounting firm, and not a government body.',
-      legal: 'Counter Audit is not affiliated with, and is not approved by, any government agency.',
-      not_firm: 'An independent qualification and referral service.',
+      disclaimer: 'One clear conversation. A more confident next step.',
+      legal: 'Your privacy matters to us.',
+      not_firm: 'Triage and guidance for business tax files.',
       rights: '© 2026 COUNTER AUDIT',
     },
     errors: {

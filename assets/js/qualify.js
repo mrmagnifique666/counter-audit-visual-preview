@@ -1,18 +1,4 @@
-/**
- * COUNTER AUDIT — qualification engine.
- *
- * Shared, dependency-free, deterministic. This exact logic is the client-side
- * preview AND is what the PHP endpoint re-implements server-side (never trust
- * the client). Keep the two in sync; the contract is pinned by
- * tests/unit/qualify.test.mjs.
- *
- * Design intent (transparent, not adversarial):
- *  - $50,000 alleged liability is the eligibility base.
- *  - Enforcement measures, urgency and procedural stage drive prioritisation.
- *  - Under $50,000 gets a respectful "not priority" result and education,
- *    EXCEPT when there is an active seizure, a critical deadline, or a court
- *    file — those can request a review.
- */
+
 
 export const ELIGIBILITY_THRESHOLD = 50000;
 

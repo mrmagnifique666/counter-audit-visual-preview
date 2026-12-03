@@ -1,5 +1,5 @@
-# COUNTER AUDIT — public visual preview
+# COUNTER AUDIT — visual preview
 
-This is a static design preview, not a live referral or intake service. The forms are simulations: submissions are handled in the browser only, are not sent to a server, and are not stored. Do not enter real personal or tax information.
+Static visual preview only. Form submissions are simulated in the browser, never sent to a server and never stored. Do not enter real personal or tax information.
 
-The public package intentionally excludes PHP endpoints, credentials, test artifacts, and server-side storage.
+This package excludes PHP endpoints, credentials, test artifacts and server-side storage.
