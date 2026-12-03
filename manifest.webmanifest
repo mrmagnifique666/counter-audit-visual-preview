@@ -1,0 +1,15 @@
+{
+  "name": "COUNTER AUDIT",
+  "short_name": "COUNTER AUDIT",
+  "description": "Bilingual qualification of tax dispute files (Revenu Québec / CRA). Not a law firm and not an accounting firm.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070E18",
+  "theme_color": "#070E18",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/img/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

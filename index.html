@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COUNTER AUDIT — Dossier fiscal d’entreprise (Revenu Québec / ARC)</title>
+<meta name="description" content="Triage et orientation bilingues pour entreprises confrontées à une cotisation de 50 000 $+, des déclarations en retard ou une saisie. Aucun NAS ni document à l’accueil.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070E18">
+<link rel="canonical" href="https://mrmagnifique666.github.io/counter-audit-preview/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COUNTER AUDIT">
+<meta property="og:title" content="COUNTER AUDIT — Dossier fiscal d’entreprise">
+<meta property="og:description" content="Triage bilingue pour les entreprises confrontées à une cotisation importante, des déclarations en retard ou une saisie.">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta name="twitter:card" content="summary">
+<!--
+  JSON-LD: intentionally minimal and truthful. Operator legal name, postal
+  address, telephone and logo URL have NOT been supplied, so no fabricated
+  Organization fields are emitted. Fill these in before launch if desired.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "COUNTER AUDIT",
+  "description": "Independent bilingual qualification and referral service for tax dispute files involving Revenu Québec or the Canada Revenue Agency. Not a law firm and not an accounting firm.",
+  "knowsAbout": [
+    "Revenu Québec notices and objections",
+    "Canada Revenue Agency reassessments and objections",
+    "Tax collection measures: seizure, garnishment, legal hypothec",
+    "Administrative and court-stage tax dispute routing"
+  ],
+  "areaServed": { "@type": "Country", "name": "Canada" }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#wizard" data-i18n="nav.wizard">Qualification</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="COUNTER AUDIT">
+      <img src="assets/img/logo.svg" alt="" width="38" height="38" loading="eager" decoding="async">
+      <span class="brand-name">COUNTER <span>AUDIT</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#situations" data-i18n="nav.situations">Situations traitées</a>
+      <a href="#how" data-i18n="nav.how">Comment ça fonctionne</a>
+      <a href="#security" data-i18n="nav.security">Sécurité et confidentialité</a>
+      <a href="#faq" data-i18n="nav.faq">Questions fréquentes</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="lang-toggle" id="lang-toggle" data-i18n="nav.lang" aria-live="polite">English</button>
+    </div>
+  </div>
+</header>
+
+<div class="demo-banner" id="demo-banner" hidden role="status">
+  <div class="wrap"><p data-i18n="demo.banner"></p></div>
+</div>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="hero.eyebrow">Propriétaires d’entreprise — Revenu Québec et Agence du revenu du Canada</span>
+        <h1 data-i18n="hero.title">Un avis fiscal qui menace votre entreprise? On prend le dossier par le bon bout.</h1>
+        <p class="lede" data-i18n="hero.subtitle"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#wizard" data-i18n="hero.cta">Commencer l’évaluation confidentielle</a>
+          <a class="btn btn-ghost" href="#situations" data-i18n="hero.secondary">Voir les situations prises en charge</a>
+        </div>
+        <p class="hero-note" data-i18n="hero.note"></p>
+        <p class="hero-facts">
+          <span class="fact" data-i18n="hero.duration"></span>
+          <span class="fact" data-i18n="hero.no_ids"></span>
+        </p>
+      </div>
+      <aside class="hero-mark casefile" aria-label="Aperçu du triage de dossier">
+        <div class="casefile-top"><span data-i18n="hero.case_kicker">COUNTER AUDIT · FILE REVIEW</span><span class="casefile-stamp">01 / 04</span></div>
+        <div class="casefile-amount" data-i18n="hero.case_amount">50 000 $+</div>
+        <div class="casefile-caption" data-i18n="hero.case_caption">Montant allégué · triage prioritaire</div>
+        <div class="casefile-tags"><span data-i18n="hero.case_tag1">Revenu Québec</span><span data-i18n="hero.case_tag2">Revenue Canada</span></div>
+        <div class="casefile-rule"></div>
+        <p class="casefile-headline" data-i18n="hero.case_title">Cotisation. Déclarations en retard. Compte saisi.</p>
+        <p class="casefile-copy" data-i18n="hero.case_copy">On clarifie l’étape du dossier et on vous oriente vers le spécialiste adapté.</p>
+        <div class="casefile-bottom"><span class="casefile-mark">CA</span><span data-i18n="hero.case_footer">Un premier tri. Un prochain interlocuteur clair.</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CREDIBILITY / PROCESS STRIP -->
+  <div class="wrap">
+    <ul class="trust-strip">
+      <li><span class="trust-dot" aria-hidden="true">01</span><div><strong data-i18n="trust.confidential.title"></strong><span data-i18n="trust.confidential.desc"></span></div></li>
+      <li><span class="trust-dot" aria-hidden="true">02</span><div><strong data-i18n="trust.focus.title"></strong><span data-i18n="trust.focus.desc"></span></div></li>
+      <li><span class="trust-dot" aria-hidden="true">03</span><div><strong data-i18n="trust.referral.title"></strong><span data-i18n="trust.referral.desc"></span></div></li>
+    </ul>
+  </div>
+
+  <div class="wrap">
+    <!-- EMERGENCY WARNING -->
+    <div class="emergency" role="note" aria-labelledby="emergency-title">
+      <h2 id="emergency-title" data-i18n="emergency.title">Avis important — les délais ne sont pas suspendus</h2>
+      <p data-i18n="emergency.text"></p>
+      <a class="btn btn-urgent" id="urgent-cta" href="#wizard" data-i18n="hero.urgent"></a>
+    </div>
+  </div>
+
+  <!-- WIZARD (dominant funnel) -->
+  <section class="section" id="wizard" aria-labelledby="wizard-title">
+    <div class="wrap">
+      <div class="wizard" id="wizard-root">
+        <div class="wizard-head">
+          <h2 id="wizard-title" data-i18n="wizard.title">Qualification de votre dossier</h2>
+          <p data-i18n="wizard.intro"></p>
+          <p class="wizard-meta"><span data-i18n="hero.duration"></span><span data-i18n="hero.no_ids"></span></p>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="progress-label" data-i18n="wizard.progress" data-i18n-vars='{"current":1,"total":10}'>Étape 1 sur 10</span>
+          </div>
+          <div class="progress-track" role="progressbar" id="progress-track"
+               aria-valuemin="0" aria-valuemax="10" aria-valuenow="1" aria-labelledby="progress-label">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+
+        <form id="wizard-form" novalidate autocomplete="off">
+          <div class="wizard-body">
+            <div class="form-error-summary" id="error-summary" role="alert" data-i18n="errors.summary"></div>
+            <div class="resume-banner" id="resume-banner">
+              <p data-i18n="wizard.saved">Vos réponses sont enregistrées localement dans ce navigateur.</p>
+              <button type="button" class="btn btn-ghost" id="resume-btn" data-i18n="wizard.resume">Reprendre où j’étais</button>
+              <button type="button" class="btn btn-ghost" id="restart-top" data-i18n="wizard.restart">Recommencer</button>
+            </div>
+            <div id="wizard-step"></div>
+            <!-- honeypot: hidden from humans, tempting to bots -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <div class="wizard-foot">
+            <button type="button" class="btn btn-ghost" id="wizard-back" data-i18n="wizard.back">Retour</button>
+            <span class="spacer"></span>
+            <button type="submit" class="btn btn-primary" id="wizard-next" data-i18n="wizard.next">Continuer</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RESULT SCREEN -->
+      <div class="wizard result" id="wizard-result" hidden aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- SITUATIONS -->
+  <section class="section" id="situations" aria-labelledby="situations-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="situations-title" data-i18n="situations.title">Situations que nous qualifions</h2>
+        <p data-i18n="situations.lead"></p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><h3 data-i18n="situations.items.estimate.title"></h3><p data-i18n="situations.items.estimate.desc"></p></article>
+        <article class="card"><h3 data-i18n="situations.items.audit.title"></h3><p data-i18n="situations.items.audit.desc"></p></article>
+        <article class="card"><h3 data-i18n="situations.items.objection.title"></h3><p data-i18n="situations.items.objection.desc"></p></article>
+        <article class="card"><h3 data-i18n="situations.items.seizure.title"></h3><p data-i18n="situations.items.seizure.desc"></p></article>
+        <article class="card"><h3 data-i18n="situations.items.lien.title"></h3><p data-i18n="situations.items.lien.desc"></p></article>
+        <article class="card"><h3 data-i18n="situations.items.court.title"></h3><p data-i18n="situations.items.court.desc"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="how-title" data-i18n="how.title">Comment fonctionne la qualification</h2>
+        <p data-i18n="how.lead"></p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card"><span class="step-num" aria-hidden="true">1</span><h3 data-i18n="how.steps.one.title"></h3><p data-i18n="how.steps.one.desc"></p></article>
+        <article class="card"><span class="step-num" aria-hidden="true">2</span><h3 data-i18n="how.steps.two.title"></h3><p data-i18n="how.steps.two.desc"></p></article>
+        <article class="card"><span class="step-num" aria-hidden="true">3</span><h3 data-i18n="how.steps.three.title"></h3><p data-i18n="how.steps.three.desc"></p></article>
+        <article class="card"><span class="step-num" aria-hidden="true">4</span><h3 data-i18n="how.steps.four.title"></h3><p data-i18n="how.steps.four.desc"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS OWNER -->
+  <section class="section" id="owner" aria-labelledby="owner-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="owner-title" data-i18n="owner.title"></h2>
+        <p data-i18n="owner.lead"></p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><h3 data-i18n="owner.central.title"></h3><p data-i18n="owner.central.desc"></p></article>
+        <article class="card"><h3 data-i18n="owner.specialist.title"></h3><p data-i18n="owner.specialist.desc"></p></article>
+        <article class="card"><h3 data-i18n="owner.court.title"></h3><p data-i18n="owner.court.desc"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECURITY BOUNDARY -->
+  <section class="section" id="security" aria-labelledby="security-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="security-title" data-i18n="security.title">Sécurité et confidentialité</h2>
+        <p data-i18n="security.lead"></p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card"><h3 data-i18n="security.items.collect.title"></h3><p data-i18n="security.items.collect.desc"></p></article>
+        <article class="card"><h3 data-i18n="security.items.never.title"></h3><p data-i18n="security.items.never.desc"></p></article>
+        <article class="card"><h3 data-i18n="security.items.boundary.title"></h3><p data-i18n="security.items.boundary.desc"></p></article>
+        <article class="card"><h3 data-i18n="security.items.anonymity.title"></h3><p data-i18n="security.items.anonymity.desc"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY REQUEST -->
+  <section class="section" id="privacy-request" aria-labelledby="privacy-request-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="privacy-request-title" data-i18n="privacyform.title"></h2>
+        <p data-i18n="privacyform.lead"></p>
+        <p class="field-help" data-i18n="privacyform.note"></p>
+      </div>
+      <form class="wizard privacy-card" id="privacy-form" novalidate autocomplete="off">
+        <div class="wizard-body">
+          <div class="form-error-summary" id="privacy-error-summary" role="alert"></div>
+          <div class="field">
+            <label for="privacy_name" data-i18n="privacyform.name.label"></label>
+            <input type="text" id="privacy_name" name="privacy_name" autocomplete="name" data-i18n-attr="placeholder:privacyform.name.placeholder">
+            <p class="error-msg" id="privacy-error-privacy_name" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="privacy_email" data-i18n="privacyform.email.label"></label>
+            <input type="email" id="privacy_email" name="privacy_email" autocomplete="email" data-i18n-attr="placeholder:privacyform.email.placeholder">
+            <p class="error-msg" id="privacy-error-privacy_email" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="privacy_phone" data-i18n="privacyform.phone.label"></label>
+            <input type="tel" id="privacy_phone" name="privacy_phone" autocomplete="tel" data-i18n-attr="placeholder:privacyform.phone.placeholder">
+            <p class="error-msg" id="privacy-error-privacy_phone" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="privacy_request" data-i18n="privacyform.request.label"></label>
+            <textarea id="privacy_request" name="privacy_request" rows="4" data-i18n-attr="placeholder:privacyform.request.placeholder"></textarea>
+            <p class="error-msg" id="privacy-error-privacy_request" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="consent" for="privacy_consent">
+              <input type="checkbox" id="privacy_consent" name="consent">
+              <span data-i18n="privacyform.consent.label"></span>
+            </label>
+            <p class="error-msg" id="privacy-error-consent" role="alert"></p>
+          </div>
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="privacy_website">Website</label>
+            <input type="text" id="privacy_website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+        </div>
+        <div class="wizard-foot">
+          <span class="spacer"></span>
+          <button type="submit" class="btn btn-primary" id="privacy-submit" data-i18n="privacyform.submit"></button>
+        </div>
+      </form>
+      <div class="wizard result" id="privacy-result" hidden aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="faq-title" data-i18n="faq.title">Questions fréquentes</h2></div>
+      <details><summary data-i18n="faq.items.one.q"></summary><p data-i18n="faq.items.one.a"></p></details>
+      <details><summary data-i18n="faq.items.two.q"></summary><p data-i18n="faq.items.two.a"></p></details>
+      <details><summary data-i18n="faq.items.three.q"></summary><p data-i18n="faq.items.three.a"></p></details>
+      <details><summary data-i18n="faq.items.four.q"></summary><p data-i18n="faq.items.four.a"></p></details>
+      <details><summary data-i18n="faq.items.five.q"></summary><p data-i18n="faq.items.five.a"></p></details>
+      <details><summary data-i18n="faq.items.six.q"></summary><p data-i18n="faq.items.six.a"></p></details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section" id="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="card final-cta-card">
+        <h2 id="cta-title" data-i18n="cta.title">Vérifier mon admissibilité</h2>
+        <p data-i18n="cta.lead"></p>
+        <a class="btn btn-primary" href="#wizard" data-i18n="cta.button">Commencer la qualification</a>
+        <p class="hero-note" data-i18n="cta.note"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-disclaimer" data-i18n="footer.disclaimer"></p>
+      <p class="footer-disclaimer" data-i18n="footer.legal"></p>
+    </div>
+    <div>
+      <p class="footer-disclaimer" data-i18n="footer.not_firm"></p>
+      <div class="footer-links">
+        <button type="button" class="lang-toggle" id="privacy-open" data-i18n="privacy.title">Confidentialité</button>
+        <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      </div>
+      <p class="footer-disclaimer" data-i18n="footer.rights"></p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="privacy-modal" aria-labelledby="privacy-modal-title">
+  <div class="modal-inner">
+    <h2 id="privacy-modal-title" data-i18n="privacy.modal_title">Confidentialité et traitement des données</h2>
+    <p data-i18n="privacy.purpose"></p>
+    <p data-i18n="privacy.retention"></p>
+    <p data-i18n="privacy.not_anonymous"></p>
+    <p data-i18n="privacy.consent"></p>
+    <p><strong data-i18n="privacy.contact">Contact pour la confidentialité</strong><br>
+      <span data-i18n="privacy.officer"></span></p>
+    <p><a class="btn btn-ghost" id="privacy-form-link" href="#privacy-request" data-i18n="privacy.form_cta"></a></p>
+  </div>
+  <div class="modal-foot">
+    <button type="button" class="btn btn-ghost" id="privacy-close" data-i18n="privacy.close">Fermer</button>
+  </div>
+</dialog>
+
+<noscript>
+  <div class="wrap noscript-notice">
+    <div class="emergency"><p>La qualification interactive requiert JavaScript. / The interactive qualification requires JavaScript.</p></div>
+  </div>
+</noscript>
+
+<div class="mobile-cta" id="mobile-cta" hidden>
+  <a class="btn btn-primary" href="#wizard" data-i18n="hero.cta"></a>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
